@@ -5,5 +5,5 @@ while i < 3:
     for j in range(3):
         print(num, end=" ")
         num += 1
-    print()  # Move to the next line after each row
+    print()
     i += 1
